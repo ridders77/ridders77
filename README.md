@@ -12,8 +12,8 @@ Website: https://ridders77.github.io
 
 **[Factor decay](https://github.com/ridders77/factor-decay)**: tests whether 165 published US stock-return signals keep working after publication, extending McLean & Pontiff (2016) to December 2025. Finding: returns fall 57% from in-sample levels, with no evidence that the decay sped up after 2013.
 
-**[Are prediction markets mispriced?](https://github.com/ridders77/prediction-market-pricing)**: calibration study of 170,000+ resolved Polymarket and Kalshi markets. Finding: prices are well calibrated on average, but low-volume markets show a favourite-longshot bias and high-volume markets the reverse.
+**[Are prediction markets mispriced?](https://github.com/ridders77/prediction-market-pricing)**: calibration study of Polymarket and Kalshi: 170,000+ resolved markets collected, 50,000 priced a week before close. Finding: prices are well calibrated on average, but low-volume markets show a favourite-longshot bias and high-volume markets the reverse.
 
-**Tools:** Python (NumPy, pandas, SciPy, Matplotlib, pytest, Streamlit), Excel financial modelling.
+**Tools:** Python (NumPy, pandas), Excel financial modelling.
 
 These projects were coded with an AI assistant (Claude Code) under my direction. The design decisions are logged in the repos.
