@@ -2,6 +2,8 @@
 
 First-year Mathematics, Operational Research, Statistics and Economics (MORSE) student at the University of Warwick, interested in quantitative trading and research.
 
+Website: https://ridders77.github.io
+
 **Projects**
 
 **[Market making on real order-book data](https://github.com/ridders77/market-making-sim)**: replicates Avellaneda–Stoikov, calibrates it to Binance BTCUSDT, and replays strategies on the recorded book with a queue model. Finding: adverse selection from sweep fills makes every touch strategy lose at the back of the queue; a tabular Q-learner for execution saves ~2 bp against crossing the spread.
